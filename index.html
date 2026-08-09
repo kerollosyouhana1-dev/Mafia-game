@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لعبة المافيا</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="menu">
+
+<h1>🎭 لعبة المافيا</h1>
+
+<p>اكشف المافيا قبل ما يقضوا على أهل البلد!</p>
+<select id="players">
+    <option value="4">4 لاعبين</option>
+    <option value="6">6 لاعبين</option>
+    <option value="8">8 لاعبين</option>
+    <option value="10">10 لاعبين</option>
+</select>
+
+<button onclick="startGame()">🎮 ابدأ اللعبة</button>
+
+<button onclick="nextPlayer()">اللاعب التالي</button>
+
+<button onclick="hideRole()">🙈 إخفاء الدور</button>
+
+<button onclick="nextRound()">الجولة التالية</button>
+
+<button onclick="narrator()">🎙️ الراوي</button>
+
+<p id="role"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
